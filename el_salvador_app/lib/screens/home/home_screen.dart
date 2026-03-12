@@ -50,7 +50,7 @@ class HomeScreen extends ConsumerWidget {
                                   ),
                                 ),
                                 TextSpan(
-                                  text: 'app',
+                                  text: 'App',
                                   style: GoogleFonts.poppins(
                                     fontSize: 26,
                                     fontWeight: FontWeight.w700,
@@ -62,7 +62,7 @@ class HomeScreen extends ConsumerWidget {
                           ),
                           const SizedBox(height: 4),
                           Text(
-                            '🌴 Discover Paradise',
+                            '🌴 La nueva forma de "Turistiar" ',
                             style: GoogleFonts.poppins(
                               fontSize: 14,
                               color: AppTheme.textGrey,

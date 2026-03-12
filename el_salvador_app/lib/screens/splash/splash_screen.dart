@@ -113,7 +113,7 @@ class _SplashScreenState extends State<SplashScreen>
                         ),
                       ),
                       TextSpan(
-                        text: 'app',
+                        text: 'App',
                         style: GoogleFonts.poppins(
                           fontSize: 36,
                           fontWeight: FontWeight.w700,
@@ -126,7 +126,7 @@ class _SplashScreenState extends State<SplashScreen>
                 ),
                 const SizedBox(height: 8),
                 Text(
-                  'Discover Paradise',
+                  'La nueva forma de "Turistiar" ',
                   style: GoogleFonts.poppins(
                     fontSize: 16,
                     color: Colors.white.withValues(alpha: 0.7),

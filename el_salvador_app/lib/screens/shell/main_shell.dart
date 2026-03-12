@@ -96,7 +96,7 @@ class MainShell extends StatelessWidget {
                       boxShadow: [
                         BoxShadow(
                           color: (selectedIndex == 2
-                                  ? AppTheme.primaryBlue
+                                  ? const Color.fromARGB(255, 8, 32, 49)
                                   : AppTheme.accentOrange)
                               .withValues(alpha: 0.4),
                           blurRadius: 12,
