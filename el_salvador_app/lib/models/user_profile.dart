@@ -7,6 +7,7 @@ class UserProfile {
   final String name;
   final String nationality;
   final String? photoUrl;
+  final String distanceUnit; // 'km' or 'miles'
 
   const UserProfile({
     this.age = 25,
@@ -17,6 +18,7 @@ class UserProfile {
     this.name = 'Traveler',
     this.nationality = 'US',
     this.photoUrl,
+    this.distanceUnit = 'km',
   });
 
   UserProfile copyWith({
@@ -28,6 +30,7 @@ class UserProfile {
     String? name,
     String? nationality,
     String? photoUrl,
+    String? distanceUnit,
   }) {
     return UserProfile(
       age: age ?? this.age,
@@ -38,6 +41,7 @@ class UserProfile {
       name: name ?? this.name,
       nationality: nationality ?? this.nationality,
       photoUrl: photoUrl ?? this.photoUrl,
+      distanceUnit: distanceUnit ?? this.distanceUnit,
     );
   }
 }

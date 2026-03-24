@@ -449,7 +449,7 @@ abstract class AppLocalizations {
   /// No description provided for @savedSwipeHint.
   ///
   /// In en, this message translates to:
-  /// **'Swipe to remove'**
+  /// **'Swipe right to save destinations'**
   String get savedSwipeHint;
 
   /// No description provided for @profileDaysInSV.
@@ -481,6 +481,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Language'**
   String get profileLanguage;
+
+  /// No description provided for @profileDistanceUnit.
+  ///
+  /// In en, this message translates to:
+  /// **'Distance Unit'**
+  String get profileDistanceUnit;
 
   /// No description provided for @profileSupport.
   ///
@@ -529,6 +535,180 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'{value} stars'**
   String rating(String value);
+
+  /// No description provided for @swipeDiscover.
+  ///
+  /// In en, this message translates to:
+  /// **'Discover'**
+  String get swipeDiscover;
+
+  /// No description provided for @swipeNoMore.
+  ///
+  /// In en, this message translates to:
+  /// **'You\'ve seen all destinations!'**
+  String get swipeNoMore;
+
+  /// No description provided for @swipeReset.
+  ///
+  /// In en, this message translates to:
+  /// **'Reset & Discover More'**
+  String get swipeReset;
+
+  /// No description provided for @swipeUndo.
+  ///
+  /// In en, this message translates to:
+  /// **'Undo'**
+  String get swipeUndo;
+
+  /// No description provided for @swipeDislike.
+  ///
+  /// In en, this message translates to:
+  /// **'Dislike'**
+  String get swipeDislike;
+
+  /// No description provided for @swipeAddItinerary.
+  ///
+  /// In en, this message translates to:
+  /// **'Add to Itinerary'**
+  String get swipeAddItinerary;
+
+  /// No description provided for @swipeSave.
+  ///
+  /// In en, this message translates to:
+  /// **'Save'**
+  String get swipeSave;
+
+  /// No description provided for @swipeShare.
+  ///
+  /// In en, this message translates to:
+  /// **'Share'**
+  String get swipeShare;
+
+  /// No description provided for @swipeSaved.
+  ///
+  /// In en, this message translates to:
+  /// **'Saved!'**
+  String get swipeSaved;
+
+  /// No description provided for @swipeRemoved.
+  ///
+  /// In en, this message translates to:
+  /// **'Removed'**
+  String get swipeRemoved;
+
+  /// No description provided for @swipeUndone.
+  ///
+  /// In en, this message translates to:
+  /// **'Undone!'**
+  String get swipeUndone;
+
+  /// No description provided for @swipeSharedLink.
+  ///
+  /// In en, this message translates to:
+  /// **'Check out {name} on El Salvador App!'**
+  String swipeSharedLink(String name);
+
+  /// No description provided for @detailDifficulty.
+  ///
+  /// In en, this message translates to:
+  /// **'Difficulty'**
+  String get detailDifficulty;
+
+  /// No description provided for @detailActivities.
+  ///
+  /// In en, this message translates to:
+  /// **'Activities'**
+  String get detailActivities;
+
+  /// No description provided for @detailSpecifications.
+  ///
+  /// In en, this message translates to:
+  /// **'Key Info'**
+  String get detailSpecifications;
+
+  /// No description provided for @detailRecentReviews.
+  ///
+  /// In en, this message translates to:
+  /// **'Recent Reviews'**
+  String get detailRecentReviews;
+
+  /// No description provided for @detailDistance.
+  ///
+  /// In en, this message translates to:
+  /// **'Distance'**
+  String get detailDistance;
+
+  /// No description provided for @notificationsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Notifications'**
+  String get notificationsTitle;
+
+  /// No description provided for @notificationsEmpty.
+  ///
+  /// In en, this message translates to:
+  /// **'No notifications'**
+  String get notificationsEmpty;
+
+  /// No description provided for @notificationsMarkAllRead.
+  ///
+  /// In en, this message translates to:
+  /// **'Mark all as read'**
+  String get notificationsMarkAllRead;
+
+  /// No description provided for @guideBubbleWelcome.
+  ///
+  /// In en, this message translates to:
+  /// **'Welcome! Let\'s show you around.'**
+  String get guideBubbleWelcome;
+
+  /// No description provided for @guideBubbleSwipe.
+  ///
+  /// In en, this message translates to:
+  /// **'Swipe right to save, left to skip!'**
+  String get guideBubbleSwipe;
+
+  /// No description provided for @guideBubbleExplore.
+  ///
+  /// In en, this message translates to:
+  /// **'Discover amazing destinations here.'**
+  String get guideBubbleExplore;
+
+  /// No description provided for @guideBubbleItinerary.
+  ///
+  /// In en, this message translates to:
+  /// **'Plan your perfect trip itinerary.'**
+  String get guideBubbleItinerary;
+
+  /// No description provided for @guideBubbleProfile.
+  ///
+  /// In en, this message translates to:
+  /// **'Customize your travel preferences.'**
+  String get guideBubbleProfile;
+
+  /// No description provided for @guideBubbleSkip.
+  ///
+  /// In en, this message translates to:
+  /// **'Skip'**
+  String get guideBubbleSkip;
+
+  /// No description provided for @guideBubbleNext.
+  ///
+  /// In en, this message translates to:
+  /// **'Next'**
+  String get guideBubbleNext;
+
+  /// No description provided for @guideBubbleDone.
+  ///
+  /// In en, this message translates to:
+  /// **'Got it!'**
+  String get guideBubbleDone;
+
+  /// No description provided for @seeAll.
+  ///
+  /// In en, this message translates to:
+  /// **'See All'**
+  String get seeAll;
 }
 
 class _AppLocalizationsDelegate

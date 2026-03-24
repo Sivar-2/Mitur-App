@@ -24,9 +24,24 @@ class SavedScreen extends ConsumerWidget {
           children: [
             // Header
             Padding(
-              padding: const EdgeInsets.fromLTRB(24, 16, 24, 8),
+              padding: const EdgeInsets.fromLTRB(16, 16, 24, 8),
               child: Row(
                 children: [
+                  GestureDetector(
+                    onTap: () => context.pop(),
+                    child: Container(
+                      width: 42,
+                      height: 42,
+                      decoration: BoxDecoration(
+                        color: Colors.white,
+                        borderRadius: BorderRadius.circular(AppTheme.radiusMedium),
+                        boxShadow: AppTheme.softShadow,
+                      ),
+                      child: const Icon(Icons.arrow_back_ios_new_rounded,
+                          color: AppTheme.textDark, size: 18),
+                    ),
+                  ),
+                  const SizedBox(width: 12),
                   const Icon(Icons.favorite_rounded,
                       color: AppTheme.accentOrange, size: 28),
                   const SizedBox(width: 12),

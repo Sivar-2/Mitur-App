@@ -58,12 +58,13 @@
   "reviewForeigner": "Extranjero",
   "savedTitle": "Lugares Guardados",
   "savedEmpty": "Aún no hay lugares guardados",
-  "savedSwipeHint": "Desliza para eliminar",
+  "savedSwipeHint": "Desliza a la derecha para guardar destinos",
   "profileDaysInSV": "Días en El Salvador",
   "profileMyReviews": "Mis Reseñas",
   "profileMyPhotos": "Mis Fotos",
   "profileSettings": "Configuración",
   "profileLanguage": "Idioma",
+  "profileDistanceUnit": "Unidad de Distancia",
   "profileSupport": "Soporte",
   "profileLogout": "Cerrar Sesión",
   "itineraryTitle": "Mi Itinerario",
@@ -85,5 +86,41 @@
         "type": "String"
       }
     }
-  }
+  },
+  "swipeDiscover": "Descubrir",
+  "swipeNoMore": "¡Has visto todos los destinos!",
+  "swipeReset": "Reiniciar y Descubrir Más",
+  "swipeUndo": "Deshacer",
+  "swipeDislike": "No me gusta",
+  "swipeAddItinerary": "Agregar al Itinerario",
+  "swipeSave": "Guardar",
+  "swipeShare": "Compartir",
+  "swipeSaved": "¡Guardado!",
+  "swipeRemoved": "Eliminado",
+  "swipeUndone": "¡Deshecho!",
+  "swipeSharedLink": "¡Mira {name} en El Salvador App!",
+  "@swipeSharedLink": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "detailDifficulty": "Dificultad",
+  "detailActivities": "Actividades",
+  "detailSpecifications": "Información Clave",
+  "detailRecentReviews": "Reseñas Recientes",
+  "detailDistance": "Distancia",
+  "notificationsTitle": "Notificaciones",
+  "notificationsEmpty": "Sin notificaciones",
+  "notificationsMarkAllRead": "Marcar todo como leído",
+  "guideBubbleWelcome": "¡Bienvenido! Te mostraremos la app.",
+  "guideBubbleSwipe": "¡Desliza a la derecha para guardar, a la izquierda para saltar!",
+  "guideBubbleExplore": "Descubre destinos increíbles aquí.",
+  "guideBubbleItinerary": "Planifica tu itinerario perfecto.",
+  "guideBubbleProfile": "Personaliza tus preferencias de viaje.",
+  "guideBubbleSkip": "Saltar",
+  "guideBubbleNext": "Siguiente",
+  "guideBubbleDone": "¡Entendido!",
+  "seeAll": "Ver Todo"
 }

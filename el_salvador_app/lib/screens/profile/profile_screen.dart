@@ -426,6 +426,70 @@ class ProfileScreen extends ConsumerWidget {
               ),
               const SizedBox(height: 12),
 
+              // Distance Unit Toggle
+              Container(
+                padding: const EdgeInsets.symmetric(
+                    horizontal: 20, vertical: 14),
+                decoration: BoxDecoration(
+                  color: Colors.white,
+                  borderRadius:
+                      BorderRadius.circular(AppTheme.radiusMedium),
+                  boxShadow: AppTheme.softShadow,
+                ),
+                child: Row(
+                  children: [
+                    const Icon(Icons.straighten_rounded,
+                        color: AppTheme.primaryBlue, size: 22),
+                    const SizedBox(width: 14),
+                    Expanded(
+                      child: Text(
+                        l10n.profileDistanceUnit,
+                        style: GoogleFonts.poppins(
+                          fontSize: 15,
+                          fontWeight: FontWeight.w500,
+                        ),
+                      ),
+                    ),
+                    Container(
+                      padding: const EdgeInsets.all(2),
+                      decoration: BoxDecoration(
+                        color: AppTheme.surfaceWhite,
+                        borderRadius: BorderRadius.circular(12),
+                      ),
+                      child: Row(
+                        children: [
+                          _LangButton(
+                            label: 'KM',
+                            isSelected:
+                                profile.distanceUnit == 'km',
+                            onTap: () {
+                              if (profile.distanceUnit != 'km') {
+                                ref
+                                    .read(userProfileProvider.notifier)
+                                    .toggleDistanceUnit();
+                              }
+                            },
+                          ),
+                          _LangButton(
+                            label: 'MI',
+                            isSelected:
+                                profile.distanceUnit == 'miles',
+                            onTap: () {
+                              if (profile.distanceUnit != 'miles') {
+                                ref
+                                    .read(userProfileProvider.notifier)
+                                    .toggleDistanceUnit();
+                              }
+                            },
+                          ),
+                        ],
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+              const SizedBox(height: 12),
+
               // Support
               _ProfileSection(
                 icon: Icons.help_outline_rounded,

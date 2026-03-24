@@ -16,7 +16,6 @@ class ElSalvadorApp extends ConsumerWidget {
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
-    final router = ref.watch(routerProvider);
     final locale = ref.watch(localeProvider);
 
     return MaterialApp.router(
@@ -34,7 +33,7 @@ class ElSalvadorApp extends ConsumerWidget {
         GlobalWidgetsLocalizations.delegate,
         GlobalCupertinoLocalizations.delegate,
       ],
-      routerConfig: router,
+      routerConfig: appRouter,
     );
   }
 }

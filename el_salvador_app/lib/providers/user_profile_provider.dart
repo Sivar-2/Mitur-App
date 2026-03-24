@@ -16,6 +16,7 @@ class UserProfileNotifier extends StateNotifier<UserProfile> {
     final interests = prefs.getStringList('user_interests') ?? [];
     final name = prefs.getString('user_name') ?? 'Traveler';
     final nationality = prefs.getString('user_nationality') ?? 'US';
+    final distanceUnit = prefs.getString('distance_unit') ?? 'km';
 
     state = UserProfile(
       age: age,
@@ -25,6 +26,7 @@ class UserProfileNotifier extends StateNotifier<UserProfile> {
       interests: interests,
       name: name,
       nationality: nationality,
+      distanceUnit: distanceUnit,
     );
   }
 
@@ -58,6 +60,13 @@ class UserProfileNotifier extends StateNotifier<UserProfile> {
     state = state.copyWith(interests: current);
   }
 
+  Future<void> toggleDistanceUnit() async {
+    final newUnit = state.distanceUnit == 'km' ? 'miles' : 'km';
+    state = state.copyWith(distanceUnit: newUnit);
+    final prefs = await SharedPreferences.getInstance();
+    await prefs.setString('distance_unit', newUnit);
+  }
+
   Future<void> saveProfile() async {
     final prefs = await SharedPreferences.getInstance();
     await prefs.setInt('user_age', state.age);
@@ -67,6 +76,7 @@ class UserProfileNotifier extends StateNotifier<UserProfile> {
     await prefs.setStringList('user_interests', state.interests);
     await prefs.setString('user_name', state.name);
     await prefs.setString('user_nationality', state.nationality);
+    await prefs.setString('distance_unit', state.distanceUnit);
   }
 }
 

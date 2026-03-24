@@ -183,7 +183,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get savedEmpty => 'No saved places yet';
 
   @override
-  String get savedSwipeHint => 'Swipe to remove';
+  String get savedSwipeHint => 'Swipe right to save destinations';
 
   @override
   String get profileDaysInSV => 'Days in El Salvador';
@@ -199,6 +199,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get profileLanguage => 'Language';
+
+  @override
+  String get profileDistanceUnit => 'Distance Unit';
 
   @override
   String get profileSupport => 'Support';
@@ -227,4 +230,93 @@ class AppLocalizationsEn extends AppLocalizations {
   String rating(String value) {
     return '$value stars';
   }
+
+  @override
+  String get swipeDiscover => 'Discover';
+
+  @override
+  String get swipeNoMore => 'You\'ve seen all destinations!';
+
+  @override
+  String get swipeReset => 'Reset & Discover More';
+
+  @override
+  String get swipeUndo => 'Undo';
+
+  @override
+  String get swipeDislike => 'Dislike';
+
+  @override
+  String get swipeAddItinerary => 'Add to Itinerary';
+
+  @override
+  String get swipeSave => 'Save';
+
+  @override
+  String get swipeShare => 'Share';
+
+  @override
+  String get swipeSaved => 'Saved!';
+
+  @override
+  String get swipeRemoved => 'Removed';
+
+  @override
+  String get swipeUndone => 'Undone!';
+
+  @override
+  String swipeSharedLink(String name) {
+    return 'Check out $name on El Salvador App!';
+  }
+
+  @override
+  String get detailDifficulty => 'Difficulty';
+
+  @override
+  String get detailActivities => 'Activities';
+
+  @override
+  String get detailSpecifications => 'Key Info';
+
+  @override
+  String get detailRecentReviews => 'Recent Reviews';
+
+  @override
+  String get detailDistance => 'Distance';
+
+  @override
+  String get notificationsTitle => 'Notifications';
+
+  @override
+  String get notificationsEmpty => 'No notifications';
+
+  @override
+  String get notificationsMarkAllRead => 'Mark all as read';
+
+  @override
+  String get guideBubbleWelcome => 'Welcome! Let\'s show you around.';
+
+  @override
+  String get guideBubbleSwipe => 'Swipe right to save, left to skip!';
+
+  @override
+  String get guideBubbleExplore => 'Discover amazing destinations here.';
+
+  @override
+  String get guideBubbleItinerary => 'Plan your perfect trip itinerary.';
+
+  @override
+  String get guideBubbleProfile => 'Customize your travel preferences.';
+
+  @override
+  String get guideBubbleSkip => 'Skip';
+
+  @override
+  String get guideBubbleNext => 'Next';
+
+  @override
+  String get guideBubbleDone => 'Got it!';
+
+  @override
+  String get seeAll => 'See All';
 }

@@ -58,12 +58,13 @@
   "reviewForeigner": "Foreigner",
   "savedTitle": "Saved Places",
   "savedEmpty": "No saved places yet",
-  "savedSwipeHint": "Swipe to remove",
+  "savedSwipeHint": "Swipe right to save destinations",
   "profileDaysInSV": "Days in El Salvador",
   "profileMyReviews": "My Reviews",
   "profileMyPhotos": "My Photos",
   "profileSettings": "Settings",
   "profileLanguage": "Language",
+  "profileDistanceUnit": "Distance Unit",
   "profileSupport": "Support",
   "profileLogout": "Log Out",
   "itineraryTitle": "My Itinerary",
@@ -85,5 +86,41 @@
         "type": "String"
       }
     }
-  }
+  },
+  "swipeDiscover": "Discover",
+  "swipeNoMore": "You've seen all destinations!",
+  "swipeReset": "Reset & Discover More",
+  "swipeUndo": "Undo",
+  "swipeDislike": "Dislike",
+  "swipeAddItinerary": "Add to Itinerary",
+  "swipeSave": "Save",
+  "swipeShare": "Share",
+  "swipeSaved": "Saved!",
+  "swipeRemoved": "Removed",
+  "swipeUndone": "Undone!",
+  "swipeSharedLink": "Check out {name} on El Salvador App!",
+  "@swipeSharedLink": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "detailDifficulty": "Difficulty",
+  "detailActivities": "Activities",
+  "detailSpecifications": "Key Info",
+  "detailRecentReviews": "Recent Reviews",
+  "detailDistance": "Distance",
+  "notificationsTitle": "Notifications",
+  "notificationsEmpty": "No notifications",
+  "notificationsMarkAllRead": "Mark all as read",
+  "guideBubbleWelcome": "Welcome! Let's show you around.",
+  "guideBubbleSwipe": "Swipe right to save, left to skip!",
+  "guideBubbleExplore": "Discover amazing destinations here.",
+  "guideBubbleItinerary": "Plan your perfect trip itinerary.",
+  "guideBubbleProfile": "Customize your travel preferences.",
+  "guideBubbleSkip": "Skip",
+  "guideBubbleNext": "Next",
+  "guideBubbleDone": "Got it!",
+  "seeAll": "See All"
 }
