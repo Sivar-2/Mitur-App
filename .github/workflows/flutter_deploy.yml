@@ -23,15 +23,17 @@ jobs:
           channel: 'stable'
 
       - name: Instalar dependencias
+        working-directory: ./el_salvador_app
         run: flutter pub get
 
       - name: Compilar para Web
+        working-directory: ./el_salvador_app
         run: flutter build web --base-href "/Mitur-App/"
 
       - name: Subir artefacto
         uses: actions/upload-pages-artifact@v3
         with:
-          path: build/web
+          path: el_salvador_app/build/web
 
       - name: Desplegar en GitHub Pages
         uses: actions/deploy-pages@v4
